@@ -1,0 +1,9 @@
+name: rzd-worker
+version: 1.0.0
+description: Read-only RZD train schedules, availability, and prices via the public RZD API
+author: Oleg Tretyak
+kind: tool
+license: MIT
+provides_tools:
+  - rzd_train_search
+requires_env: []
