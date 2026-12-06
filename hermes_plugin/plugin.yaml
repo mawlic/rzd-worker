@@ -1,0 +1,9 @@
+name: rzd-search
+version: "1.1.0"
+description: Direct read-only RZD train schedules, availability, and public prices
+author: Oleg Tretyak
+kind: tool
+license: MIT
+provides_tools:
+  - rzd_search
+requires_env: []
